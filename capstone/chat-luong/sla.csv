@@ -1,1 +1,16 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng/ngày,cach_ly,1,Trưởng khối Tài chính,2,Quản lý Doanh thu và Data Engineering
+DQ-R02,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng/ngày,chan,1,Trưởng khối Tài chính,2,Quản lý Doanh thu và Giám đốc Kinh doanh
+DQ-R03,chuyen_di.gia_cuoc_vnd,Chính xác,0 dòng/ngày,cach_ly,1,Trưởng khối Tài chính,2,Quản lý Doanh thu và đối tác tích hợp
+DQ-R04,chuyen_di.trang_thai,Hợp lệ,0 dòng/ngày,cach_ly,2,Giám đốc Vận hành,8,Quản lý Vận hành Chuyến đi và Data Engineering
+DQ-R05,chuyen_di.trang_thai,Nhất quán,0 dòng/ngày,cach_ly,2,Giám đốc Vận hành,8,Quản lý Vận hành Chuyến đi và Kế toán trưởng
+DQ-R06,chuyen_di.tai_xe_id,Đầy đủ,0 dòng/ngày,cach_ly,2,Giám đốc Vận hành,8,Quản lý Đối tác Tài xế và nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.tai_xe_id,Duy nhất,0 dòng/tuần,canh_bao,2,Giám đốc Vận hành,8,Quản lý Đối tác Tài xế và nhóm Khoa học dữ liệu
+DQ-R08,chuyen_di.chuyen_id,Duy nhất,0 dòng thừa/ngày,chan,1,Giám đốc Vận hành,2,Quản lý Vận hành Chuyến đi và Trưởng khối Tài chính
+DQ-R09,chuyen_di.kenh,Hợp lệ,0 dòng/ngày,canh_bao,2,Giám đốc Kinh doanh,8,Quản lý Kênh Tăng trưởng và Marketing
+DQ-R10,chuyen_di.ghi_nhan_luc,Kịp thời,0 dòng trễ > 2 giờ/ngày,canh_bao,3,Giám đốc Vận hành,24,Quản lý Vận hành Chuyến đi và Data Engineering
+DQ-R11,chuyen_di.ket_thuc_luc,Hợp lệ,0 dòng tương lai/ngày,cach_ly,2,Giám đốc Vận hành,8,Quản lý Vận hành Chuyến đi và nhóm Khoa học dữ liệu
+DQ-R12,thanh_toan.don_vi,Hợp lệ,0 dòng khác VND/ngày,chan,1,Trưởng khối Tài chính,2,Kế toán trưởng và Giám đốc Kinh doanh
+DQ-R13,thanh_toan.so_tien,Nhất quán,0 giao dịch lệch > 1000 VND/ngày,chan,1,Trưởng khối Tài chính,2,Kế toán trưởng và Quản lý Doanh thu
+DQ-R14,thanh_toan.thoi_diem,Kịp thời,0 dòng tương lai/ngày,canh_bao,3,Trưởng khối Tài chính,24,Kế toán trưởng và hệ thống thanh toán
+DQ-R15,chuyen_di.ket_thuc_luc,Nhất quán,0 dòng kết thúc < đặt/ngày,cach_ly,2,Giám đốc Vận hành,8,Quản lý Vận hành Chuyến đi và nhóm Khoa học dữ liệu
